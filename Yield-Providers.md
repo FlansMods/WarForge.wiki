@@ -7,10 +7,9 @@ A spherical clump of dense ore blocks surrounded by regular ore blocks as indica
 
 ### Config
 Some of the generators in this mod use cell-based distributions. This means that for every 128x128 block area (or different depending on cell size) there are between "Min Deposits" and "Max Deposits" nodes. This ensures an even distribution around the world without being constrained to a single chunk
+
 `"Dense Gold - Cell Size"=128`
-
 `"Dense Gold - Min Deposits Per Cell"=1`
-
 `"Dense Gold - Max Deposits Per Cell"=2`
 
 These settings are fairly self explanatory
