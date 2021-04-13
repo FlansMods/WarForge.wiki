@@ -12,5 +12,6 @@ Once you have this block, place it in the chunk you want to claim and right clic
 **You cannot move a placed citadel more often than once every 7 days, so pick your location carefully**  
 
 To expand your claims, you need to craft Basic Claim or Reinforced Claim blocks.  
-![](https://i.imgur.com/goIPK0B.png)
+![](https://i.imgur.com/goIPK0B.png)  
+
 Officers of the faction can place these additional claim blocks.
