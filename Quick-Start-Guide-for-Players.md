@@ -14,4 +14,4 @@ Once you have this block, place it in the chunk you want to claim and right clic
 To expand your claims, you need to craft Basic Claim or Reinforced Claim blocks.  
 ![](https://i.imgur.com/goIPK0B.png)  
 
-Officers of the faction can place these additional claim blocks.
+Officers of the faction can place these additional claim blocks. The Reinforced Claim block has more resistance in a siege, with a value of 10 as opposed to the Basic Claim's 5. See the siege page for more info
